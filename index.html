@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Unemployment Clicker</title>
+    <link rel="icon" href="couch.png" type="image/x-icon">
+    <link rel="stylesheet" href="css.css">
+    <script src="js.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<header>
+    <h1>Unemployment Clicker.</h1>
+    <p id="job"><i>Get a job.</i></p>
+</header>
+
+<body>
+    <main>
+        <div class="buttons">
+            <button id="clicker" onclick="clicked()">Click Here.</button>
+            <button id="updater" onclick="buy()">Buy New Upgrade.</button>
+        </div>
+    <h4>Count:</h4>
+    <p id="status"><i>Zero</i></p>
+    <!-- <h1 id="plusEffect">+1</h1> -->
+    <!-- Originally supposed to be an effect where it flashes a "+1" on-screen for each click, but I scrapped it due to difficulty. -->
+    </main>
+    <hr>
+    <div class="stats-ext">
+        <div class="stats">
+            <ol>
+                <h4>Upgrades Unlocked:</h4>
+                <li id="u1"><i>None</i></li>
+                <li id="u2"></li>
+                <li id="u3"></li>
+                <li id="u4"></li>
+                <li id="u5"></li>
+                <li id="u6"></li>
+            </ol>
+            <ol>
+                <h4>Upgrade List (Clicks & Cost):</h4>
+                <li>50: Bigger & Better Button</li>
+                <li>100: Clicker Slave (Clicks for you. Not a real person.)</li>
+                <li>250: Easy Mode</li>
+                <li>390: Nothing &#9786;</li>
+                <li>620: Free Gift</li>
+                <li>1000: Mystery (Not Worth it)</li>
+                <li>+? More Mystery Upgrades</li>
+            </ol>
+        </div>
+    </div>
+    <div class="stats-ext">
+        <div class="stats">
+            <p id="lv">Level: I</p>
+            <p class="bgm-label">Complementary Music.</p>
+            <audio controls>
+                <source src="bg-music.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+</body>
+
+<footer>
+    <p>Copyright © 2026 Lorem Ipsum Inc., All Rights Reserved</p>
+    <a href="https://www.linkedin.com/" target="_blank">Click Me!</a>
+    <p>I do not own any of the music used in this game.</p>
+    <p>All rights to the music belong to their respective owners, used with permission (copyright-free).</p>
+</footer>
+
+</html>

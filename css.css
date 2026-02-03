@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    font-family: "Lexend";
+}
+
+header{
+    padding: 20px;
+    background-color: rgb(158, 123, 77);
+    margin-bottom: 15px;
+}
+
+main{
+    text-align: center;
+}
+
+hr{
+    margin: 10px;
+}
+
+/* #plusEffect{
+    display: none;
+    z-index: 5;
+    position: fixed;
+    top: 120px;      
+    right: 20px;    
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 5px;
+} */
+
+.lexend{
+  font-family: "Lexend", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.stats{
+    background-color: lightgray;
+    padding: 30px 50px 40px 50px;
+    border-radius: 20px;
+}
+
+.stats-ext{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.buttons{
+    margin: 10px;
+}
+
+#lv{
+    font-size: 25px;
+    font-weight: 700;
+    color: black;
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+footer{
+    background-color:cornflowerblue;
+    padding: 40px;
+}
+
+.bgm-label{
+    margin: 0px 0px 5px 0px;
+}
